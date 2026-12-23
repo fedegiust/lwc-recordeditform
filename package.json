@@ -4,7 +4,7 @@
   "description": "Lightning Web Components Demo",
   "main": "index.js",
   "dependencies": {
-    "eslint": "^5.16.0"
+    "eslint": "^10.17.0"
   },
   "devDependencies": {
     "@salesforce/lwc-jest": "^0.5.1"
